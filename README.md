@@ -23,7 +23,7 @@ Output includes:
 - Python 3.12+ (for running from source, exe self contained)
 - Python dependencies listed in `requirements.txt`
 - Project Zomboid Build 42 setup
-- Parent mod installed if your pack depends on one (example: `\TrueMoozicTali`)
+- Parent mod installed if your pack depends on one (example: `\TrueMoozic`)
 - Leaving this blank will package all dependant assets in the output
 
 ## Contributor Setup (One Command)
